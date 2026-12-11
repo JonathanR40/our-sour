@@ -1,0 +1,23 @@
+# ---------- Backend (Maven / IntelliJ) ----------
+backend/target/
+backend/.idea/
+backend/*.iml
+
+# ---------- App Android ----------
+mobile/.gradle/
+mobile/.kotlin/
+mobile/build/
+mobile/app/build/
+mobile/.idea/
+mobile/local.properties
+mobile/captures/
+*.iml
+
+# ---------- Firma del APK (secreto) ----------
+*.jks
+*.keystore
+keystore.properties
+
+# ---------- Sistema ----------
+.DS_Store
+Thumbs.db

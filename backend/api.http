@@ -1,0 +1,30 @@
+### Pruebas rápidas desde IntelliJ (abre este archivo y presiona ▶ junto a cada petición)
+@base = http://localhost:8080
+
+### Login admin (copia el "token" de la respuesta)
+POST {{base}}/api/auth/login
+Content-Type: application/json
+
+{"mail":"admin@oursour.cl","pass":"admin"}
+
+### Login cliente
+POST {{base}}/api/auth/login
+Content-Type: application/json
+
+{"mail":"cliente@oursour.cl","pass":"cliente"}
+
+### Catálogo (público)
+GET {{base}}/api/productos
+
+### Recetas (público)
+GET {{base}}/api/recetas
+
+### Producto por QR
+GET {{base}}/api/productos/qr/OURSOUR-P-1
+
+### Confirmar pedido (pega el token del cliente)
+POST {{base}}/api/pedidos
+Content-Type: application/json
+Authorization: Bearer PEGA_AQUI_EL_TOKEN
+
+{"items":[{"productoId":4,"cantidad":1},{"productoId":1,"cantidad":1}]}
